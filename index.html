@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eng41 — Тренажёр слов: Web & E-mail</title>
+  <title>Eng41 — Тренажёр слов (63 слова)</title>
   <style>
     :root {
       --bg: #f4f6fb;
@@ -939,10 +939,10 @@
     <!-- Top Bar -->
     <header class="topbar">
       <div class="brand">
-        <div class="brand-logo">49</div>
+        <div class="brand-logo">63</div>
         <div>
           <div class="brand-title" id="ui-app-title">Eng41 Vocab Lab</div>
-          <div class="brand-sub" id="ui-app-sub">Web, IT & E-mail — система интервального запоминания</div>
+          <div class="brand-sub" id="ui-app-sub">Web, E-mail & Общая лексика — система интервального запоминания</div>
         </div>
       </div>
 
@@ -962,7 +962,7 @@
         <div class="stat-label" id="lbl-overall-mastery">Общий прогресс запоминания</div>
         <div class="stat-val">
           <span id="stat-mastery-pct">0%</span>
-          <span class="stat-sub" id="stat-mastery-detail">0 из 49 выучено</span>
+          <span class="stat-sub" id="stat-mastery-detail">0 из 63 выучено</span>
         </div>
         <div class="progress-track">
           <div class="progress-seg-mastered" id="seg-mastered" style="width:0%"></div>
@@ -996,7 +996,7 @@
         <button class="mode-tab" data-mode="flashcards">🗂️ <span data-i18n="tab_cards">Карточки</span></button>
         <button class="mode-tab" data-mode="typing">⌨️ <span data-i18n="tab_type">Правописание</span></button>
         <button class="mode-tab" data-mode="match">🧩 <span data-i18n="tab_match">Пары</span></button>
-        <button class="mode-tab" data-mode="list">📖 <span data-i18n="tab_list">Словарь (49)</span></button>
+        <button class="mode-tab" data-mode="list">📖 <span data-i18n="tab_list">Словарь (63)</span></button>
       </nav>
     </section>
 
@@ -1006,7 +1006,7 @@
 
   <script>
     // ===========================
-    // 1. VOCABULARY DATA (49 items from the two sheets)
+    // 1. VOCABULARY DATA (63 items across 3 sets)
     // ===========================
     const VOCAB = [
       // Set 1: Web & Internet (24 items)
@@ -1403,6 +1403,120 @@
         accept: ["proofread", "proof read"],
         example: "Always proofread your email for typos before hitting Send.",
         note: "Вычитывать текст на наличие опечаток и ошибок."
+      },
+
+      // Set 3: General & Literary Lexis (14 items)
+      {
+        id: 50, set: 3,
+        en: "herd",
+        uk: "стадо",
+        accept: ["herd"],
+        example: "A large herd of cattle moved slowly across the green valley.",
+        note: "Стадо (коров, овец, оленей и др.)."
+      },
+      {
+        id: 51, set: 3,
+        en: "come in handy",
+        uk: "стати в пригоді",
+        accept: ["come in handy"],
+        example: "These vocabulary notes will definitely come in handy before the exam.",
+        note: "Идиома: пригодиться, оказаться полезным."
+      },
+      {
+        id: 52, set: 3,
+        en: "encroach",
+        uk: "посягати на, захоплювати",
+        accept: ["encroach", "encroach on", "encroach upon"],
+        example: "New suburbs began to encroach on the surrounding farmland.",
+        note: "Посягать (часто с предлогом on/upon), вторгаться, захватывать территорию или права."
+      },
+      {
+        id: 53, set: 3,
+        en: "wander out",
+        uk: "виводити, виходити (погуляти)",
+        accept: ["wander out"],
+        example: "The sheep sometimes wander out of the pasture if the gate is open.",
+        note: "Выходить побродить/погулять, выбредать за пределы."
+      },
+      {
+        id: 54, set: 3,
+        en: "tribal",
+        uk: "племінний",
+        accept: ["tribal"],
+        example: "The museum displays traditional tribal art and textiles.",
+        note: "Прилагательное от tribe (племя) — племенной, родовой."
+      },
+      {
+        id: 55, set: 3,
+        en: "genuine",
+        uk: "справжній",
+        accept: ["genuine"],
+        example: "She showed genuine interest in learning about local traditions.",
+        note: "Настоящий, подлинный, искренний (не подделка)."
+      },
+      {
+        id: 56, set: 3,
+        en: "inculcated",
+        uk: "прищеплений",
+        accept: ["inculcated", "inculcate"],
+        example: "Respect for elders was deeply inculcated in them from childhood.",
+        note: "Привитый, внушённый (от глагола inculcate — прививать ценности/привычки)."
+      },
+      {
+        id: 57, set: 3,
+        en: "hamlets",
+        uk: "хутори",
+        accept: ["hamlets", "hamlet"],
+        example: "Tiny hamlets are scattered among the distant hills.",
+        note: "Маленькие деревушки, хутора (меньше, чем village)."
+      },
+      {
+        id: 58, set: 3,
+        en: "distinguished",
+        uk: "видатний",
+        accept: ["distinguished"],
+        example: "He is a distinguished scholar known across the entire country.",
+        note: "Выдающийся, знаменитый, почётный, благородного вида."
+      },
+      {
+        id: 59, set: 3,
+        en: "exude",
+        uk: "випромінювати",
+        accept: ["exude"],
+        example: "Calm leaders exude confidence even in difficult situations.",
+        note: "Излучать (уверенность, тепло, обаяние) или выделять (запах/влагу)."
+      },
+      {
+        id: 60, set: 3,
+        en: "gem",
+        uk: "коштовний камінь",
+        accept: ["gem"],
+        example: "The ring features a rare green gem set in gold.",
+        note: "Драгоценный камень, самоцвет (также перен. «жемчужина»)."
+      },
+      {
+        id: 61, set: 3,
+        en: "wealth",
+        uk: "багатство",
+        accept: ["wealth"],
+        example: "For centuries, livestock was considered a major measure of wealth.",
+        note: "Богатство, состояние, изобилие."
+      },
+      {
+        id: 62, set: 3,
+        en: "glossy",
+        uk: "блискучий",
+        accept: ["glossy"],
+        example: "The magazine is printed on thick, glossy paper.",
+        note: "Блестящий, глянцевый, лоснящийся."
+      },
+      {
+        id: 63, set: 3,
+        en: "nobility",
+        uk: "шляхетність, аристократія",
+        accept: ["nobility"],
+        example: "Many old castles once belonged to the local nobility.",
+        note: "Знать, аристократия, а также благородство характера."
       }
     ];
 
@@ -1411,7 +1525,7 @@
     // ===========================
     const I18N = {
       ru: {
-        app_sub: "Web, IT & E-mail — идеальная система для изучения слов",
+        app_sub: "Web, E-mail & Общая лексика — идеальная система для изучения слов",
         tts_on: "Озвучка: Вкл",
         tts_off: "Озвучка: Выкл",
         overall_mastery: "Общий прогресс запоминания",
@@ -1423,6 +1537,7 @@
         deck_all: "Все слова",
         deck_set1: "Веб и сайты",
         deck_set2: "Почта и общение",
+        deck_set3: "Общая лексика",
         deck_hard: "Сложные ★",
         deck_due: "К повторению",
         tab_smart: "Умный цикл",
@@ -1430,17 +1545,17 @@
         tab_cards: "Карточки",
         tab_type: "Правописание",
         tab_match: "Пары",
-        tab_list: "Словарь (49)",
+        tab_list: "Словарь (63)",
         empty_title: "В этой выборке пока пусто",
         empty_desc_hard: "Отмечай трудные слова звёздочкой ★ или ошибайся в тренажёрах — они появятся здесь для прицельной проработки.",
         empty_desc_due: "Все запланированные повторения на данный момент выполнены! Можно переключиться на все слова или сыграть в викторину.",
-        switch_all: "Показать все 49 слов",
+        switch_all: "Показать все 63 слова",
         status_new: "Новое",
         status_learning: "Учится",
         status_mastered: "Выучено"
       },
       uk: {
-        app_sub: "Web, IT & E-mail — система інтервального запам'ятовування",
+        app_sub: "Web, E-mail & Загальна лексика — система інтервального запам'ятовування",
         tts_on: "Озвучка: Увімк.",
         tts_off: "Озвучка: Вимк.",
         overall_mastery: "Загальний прогрес вивчення",
@@ -1452,6 +1567,7 @@
         deck_all: "Усі слова",
         deck_set1: "Веб і сайти",
         deck_set2: "Пошта і спілкування",
+        deck_set3: "Загальна лексика",
         deck_hard: "Складні ★",
         deck_due: "На повторення",
         tab_smart: "Розумний цикл",
@@ -1459,11 +1575,11 @@
         tab_cards: "Картки",
         tab_type: "Правопис",
         tab_match: "Пари",
-        tab_list: "Словник (49)",
+        tab_list: "Словник (63)",
         empty_title: "У цій вибірці поки порожньо",
         empty_desc_hard: "Позначай складні слова зірочкою ★ або помиляйся у тренажерах — вони з'являться тут для опрацювання.",
         empty_desc_due: "Усі заплановані повторення виконано! Можна перемкнутися на всі слова або зіграти у вікторину.",
-        switch_all: "Показати всі 49 слів",
+        switch_all: "Показати всі 63 слова",
         status_new: "Нове",
         status_learning: "Вивчається",
         status_mastered: "Вивчено"
@@ -1612,9 +1728,16 @@
     function getDeckWords(deck = currentDeck) {
       if (deck === "set1") return VOCAB.filter(v => v.set === 1);
       if (deck === "set2") return VOCAB.filter(v => v.set === 2);
+      if (deck === "set3") return VOCAB.filter(v => v.set === 3);
       if (deck === "hard") return VOCAB.filter(v => isWordHard(v.id));
       if (deck === "due") return VOCAB.filter(v => isWordDue(v.id) || getWordStat(v.id).seen === 0);
       return [...VOCAB];
+    }
+
+    function setLabel(setNum) {
+      if (setNum === 1) return "Web & IT";
+      if (setNum === 2) return "E-mail & Communication";
+      return "Общая лексика";
     }
 
     function shuffle(arr) {
@@ -1709,8 +1832,9 @@
     function renderDeckPills() {
       const decks = [
         { id: "all", label: t("deck_all"), count: VOCAB.length },
-        { id: "set1", label: t("deck_set1"), count: 24 },
-        { id: "set2", label: t("deck_set2"), count: 25 },
+        { id: "set1", label: t("deck_set1"), count: VOCAB.filter(v => v.set === 1).length },
+        { id: "set2", label: t("deck_set2"), count: VOCAB.filter(v => v.set === 2).length },
+        { id: "set3", label: t("deck_set3"), count: VOCAB.filter(v => v.set === 3).length },
         { id: "hard", label: t("deck_hard"), count: VOCAB.filter(v => isWordHard(v.id)).length },
         { id: "due", label: t("deck_due"), count: VOCAB.filter(v => isWordDue(v.id) || getWordStat(v.id).seen === 0).length }
       ];
@@ -1840,7 +1964,7 @@
               <button class="star-btn ${st.starred ? "starred" : ""}" id="smart-star" title="Отметить трудным">${st.starred ? "★" : "☆"}</button>
             </div>
             <div class="quiz-prompt-card" style="padding:28px 22px;">
-              <div class="quiz-dir-tag">Set ${w.set} • ${w.set === 1 ? "Web & IT" : "E-mail"}</div>
+              <div class="quiz-dir-tag">Set ${w.set} • ${setLabel(w.set)}</div>
               <div class="fc-word">${escapeHtml(w.en)}</div>
               <div style="font-size:20px;font-weight:700;color:var(--primary);margin:10px 0;">${escapeHtml(w.uk)}</div>
               <div class="fc-note">${escapeHtml(w.note)}</div>
@@ -2410,7 +2534,7 @@
                   <div class="fc-word">${escapeHtml(frontText)}</div>
                   ${fcCfg.dir === "en-uk" ? `<button class="btn btn-secondary btn-sm" id="fc-speak-front">🔊 Озвучить</button>` : ""}
                 </div>
-                <div class="fc-note">Set ${w.set} • ${w.set === 1 ? "Web & Websites" : "E-mail & Communication"}</div>
+                <div class="fc-note">Set ${w.set} • ${setLabel(w.set)}</div>
               </div>
 
               <div class="fc-face fc-back">
